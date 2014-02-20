@@ -4,6 +4,7 @@ This page lists third party plugins that have been developed for MyBatis generat
 |------------|:-----------|:---|:--|
 
 
+Type should be one of the following:
 
 |Type        |Description                                                         |
 |------------|:-------------------------------------------------------------------|
