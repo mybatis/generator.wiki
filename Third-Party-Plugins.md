@@ -2,7 +2,7 @@ This page lists third party plugins that have been developed for MyBatis generat
 
 |Plugin Name |Description |Type|URL|
 |------------|:-----------|:---|:--|
-
+|JAXB Annotations |This Plugin enables MyBatis Generator (mbg) to add JAXB annotations to the generated Java Model classes. This plugin provides reasonable flexibility while adding JAXB annotations at both, the class level and field / property level. |plugin |https://github.com/mahiarmody/Mbg-Plugin-Jaxb/wiki|
 
 Type should be one of the following:
 
