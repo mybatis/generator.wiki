@@ -1,4 +1,4 @@
-This page lists third party plugins that have been developed for MyBatis generator.
+This page lists third party plugins and other tools that have been developed for MyBatis generator.
 
 |Plugin Name |Description |Type|URL|
 |------------|:-----------|:---|:--|
