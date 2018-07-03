@@ -11,3 +11,5 @@ For this reason it is crucial to understand that if you disable all comments in 
 
 ## Java Code Merge
 Java code merge is only supported in the Eclipse plugin. All the underlying Java parsing and AST support is supplied by the Eclipse JDT. When running the generator through the Eclipse plugin Java code will always be merged.
+
+Outside of the Eclipse plugin, the generator will either overwrite existing Java files, or will generate a new file with a unique name. This is controlled by the `-overwrite` flag in the Maven/Ant/Command line method of running the generator.
