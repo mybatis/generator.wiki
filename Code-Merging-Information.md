@@ -12,4 +12,9 @@ For this reason it is crucial to understand that if you disable all comments in 
 ## Java Code Merge
 Java code merge is only supported in the Eclipse plugin. All the underlying Java parsing and AST support is supplied by the Eclipse JDT. When running the generator through the Eclipse plugin Java code will always be merged.
 
-Outside of the Eclipse plugin, the generator will either overwrite existing Java files, or will generate a new file with a unique name. This is controlled by the `-overwrite` flag in the Maven/Ant/Command line method of running the generator.
+Outside of the Eclipse plugin, the generator will either overwrite existing Java files, or will generate a new file with a unique name (e.g. MyTable.java.1). This is controlled by the `-overwrite` flag in the Maven/Ant/Command line method of running the generator.
+
+## XML Code Merge
+XML merge is supported in all environments. By default the generator will *always* attempt to merge XML files.
+
+If you wish to disable XML file merging, you can use the `UnmergeableXmlMappersPlugin` to disable XML code merge. In Eclipse, this will force XML files to be written with a unique name. Outside of Eclipse this will cause the generator to honor the `-overwrite` flag to either overwrite existing XML or generate a file with a unique name.
