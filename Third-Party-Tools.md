@@ -7,7 +7,7 @@ This page lists third party plugins and other tools that have been developed for
 |mybatis-generator-gradle-plugin |This plugin is based on mybatis generator maven plugin.This is a Gradle plugin of mybatis generator plugin(mbg).This plugin has all the features of mybatis generator maven plugin,but the plugin realization of groovy from gradle3.3.|plugin |[_**gradle plugin page**_](https://plugins.gradle.org/plugin/com.cuisongliu.plugin.mybatis-generator) <br/> [_**github page**_](https://github.com/cuisongliu/mybatis_generator_gradle_plugin)
 |Lombok Annotations|The Plugin can add Lombok annotations to the generated Java Model classes|plugin|https://github.com/WGKLoveStudy/mbg_lombok_plugin/tree/master|
 |mybatis-generator-plugin|The plugins (such as SelectOneByExamplePlugin, LimitPlugin, ModelBuilderPlugin, ExampleEnhancedPlugin, ExampleTargetPlugin, BatchInsertPlugin, LogicalDeletePlugin, ModelColumnPlugin, UpsertPlugin, SelectiveEnhancedPlugin, CommentPlugin, IncrementsPlugin, SelectSelectivePlugin, OptimisticLockerPlugin, TableRenameConfigurationPlugin, LombokPlugin, etc) base on 'XMLMAPPER' config and tested with Mysql.|plugin|https://github.com/itfsw/mybatis-generator-plugin|
-|mygen|The extension handle template and generate files|extension|https://github.com/iMinusMinus/extension
+|mygen|The extension handle template and generate files|extension|https://github.com/iMinusMinus/extension/tree/master/mygen
 
 Type should be one of the following:
 
