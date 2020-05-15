@@ -1,1 +1,0 @@
-how to set domainObjectName suffix in generateConfig.xml for mybatis generator.
