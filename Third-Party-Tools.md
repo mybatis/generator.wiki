@@ -8,7 +8,8 @@ This page lists third party plugins and other tools that have been developed for
 |Lombok Annotations|The Plugin can add Lombok annotations to the generated Java Model classes|plugin|https://github.com/WGKLoveStudy/mbg_lombok_plugin/tree/master|
 |mybatis-generator-plugin|The plugins (such as SelectOneByExamplePlugin, LimitPlugin, ModelBuilderPlugin, ExampleEnhancedPlugin, ExampleTargetPlugin, BatchInsertPlugin, LogicalDeletePlugin, ModelColumnPlugin, UpsertPlugin, SelectiveEnhancedPlugin, CommentPlugin, IncrementsPlugin, SelectSelectivePlugin, OptimisticLockerPlugin, TableRenameConfigurationPlugin, LombokPlugin, etc) base on 'XMLMAPPER' config and tested with Mysql.|plugin|https://github.com/itfsw/mybatis-generator-plugin|
 |mygen|The extension handle template and generate files|extension|https://github.com/iMinusMinus/extension/tree/master/mygen
-| mybatis-extension-plugin | LombokPlugin <br/> DomainPlugin <br/> RepositoryPlugin <br/> ServicePlugin <br/> ControllerPlugin |plugin|https://github.com/mioxs/mybatis-extension-plugin
+| mybatis-extension-plugin | LombokPlugin <br/> DomainPlugin <br/> RepositoryPlugin <br/> ServicePlugin <br/> ControllerPlugin |plugin|https://github.com/mioxs/mybatis-extension-plugin|
+|mybatis-generator-custom-plugins|A collection of 6 custom MyBatis Generator plugins including MySQL extensions (InsertIgnoreIntoPlugin, InsertOnDuplicateKeyPlugin, ReplaceIntoPlugin) for enhanced SQL operations, and code generation plugins (DtoGeneratorPlugin, ServiceGeneratorPlugin, CustomerMapperPlugin) for automated DTO, Service, and Mapper class generation with Lombok support.|plugin|[_**GitHub Repository**_](https://github.com/GOODDAYDAY/mybatis-generator-custome-plugins) <br/> [_**中文博客**_](https://gooddayday.github.io/2025/09/8.1-mybatis-generator-custom-plugins-zh/) <br/> [_**English Blog**_](https://gooddayday.github.io/2025/09/8.2-mybatis-generator-custom-plugins-en/)|
 
 Type should be one of the following:
 
